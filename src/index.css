@@ -1,0 +1,97 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(160deg, #fff4fa 0%, #ffdce9 24%, #3b0f2e 58%, #190819 100%);
+  color: #fff8fc;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  filter: blur(2px);
+}
+
+body::before {
+  top: -80px;
+  left: -80px;
+  width: 360px;
+  height: 360px;
+  background: radial-gradient(circle, rgba(255, 210, 227, 0.7), rgba(255, 210, 227, 0));
+}
+
+body::after {
+  right: -110px;
+  bottom: -110px;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(194, 24, 91, 0.3), rgba(194, 24, 91, 0));
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2a1436;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ff8fb1, #ff4d88, #7b2cbf);
+}
+
+::selection {
+  background: #ff4d88;
+  color: #fff;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px) scale(0.98);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+.backdrop-grid {
+  background-image: radial-gradient(circle at 25% 25%, rgba(255, 184, 214, 0.2), transparent 25%),
+    radial-gradient(circle at 78% 72%, rgba(255, 106, 162, 0.18), transparent 30%);
+}
+
+@layer components {
+  .romantic-card {
+    @apply rounded-3xl border border-pink-100/20 bg-gradient-to-br from-pink-100/10 via-pink-50/5 to-fuchsia-200/10 p-6 backdrop-blur-xl shadow-flower sm:p-10;
+  }
+
+  .romantic-button {
+    @apply rounded-full bg-gradient-to-r from-rose via-berry to-plum px-8 py-3 text-base font-semibold text-white shadow-romantic transition duration-300 hover:scale-105 hover:brightness-110 active:scale-95;
+  }
+
+  .section-title {
+    @apply text-center font-display text-3xl text-petal sm:text-4xl;
+    text-shadow: 0 6px 30px rgba(255, 143, 177, 0.55);
+  }
+}
+
+@media (pointer: coarse) {
+  .fancy-cursor,
+  .fancy-cursor-ring {
+    display: none;
+  }
+}

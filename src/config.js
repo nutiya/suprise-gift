@@ -20,34 +20,34 @@ export const appContent = {
     heading: "Our Sweet Memories",
     images: [
       {
-        src: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1200&q=80",
+        src: "/images/image1.png",
         alt: "Romantic sunset",
-        caption: "Our dreamy sunset walks"
+        caption: "Our couple picture"
       },
       {
-        src: "https://images.unsplash.com/photo-1496843916299-590492c751f4?auto=format&fit=crop&w=1200&q=80",
+        src: "/images/image2.png",
         alt: "Holding hands",
-        caption: "The comfort of your hand"
+        caption: "The sunset we watched together at the beach"
       },
       {
-        src: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=80",
+        src: "/images/image3.png",
         alt: "Smiling couple",
         caption: "Our happiest laughs"
       },
       {
-        src: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=80",
+        src: "/images/image4.png",
         alt: "Heart lights",
-        caption: "Love in every light"
+        caption: "Temple of love in Seam Reap"
       },
       {
-        src: "https://images.unsplash.com/photo-1501901609772-df0848060b33?auto=format&fit=crop&w=1200&q=80",
-        alt: "Date night",
-        caption: "Our favorite date nights"
+        src: "/images/image5.png",
+        alt: "Romantic picture",
+        caption: "Romantic picture in Seam Reap"
       },
       {
-        src: "https://images.unsplash.com/photo-1529634898452-eff7c3c53f95?auto=format&fit=crop&w=1200&q=80",
+        src: "/images/image6.png",
         alt: "Romantic dinner",
-        caption: "Forever my favorite person"
+        caption: "Temple visit"
       }
     ]
   },
